@@ -23,17 +23,14 @@ max_client_conn = 100
 
 [realtime]
 enabled = true
-port = 54323
 ip_version = "IPv4"
 
 [studio]
 enabled = true
-port = 54323
 api_url = "http://localhost"
 
 [inbucket]
 enabled = true
-port = 54324
 smtp_port = 54325
 pop3_port = 54326
 
@@ -54,6 +51,3 @@ enable_signup = true
 enable_signup = true
 double_confirm_changes = true
 enable_confirmations = false
-
-[edge_functions]
-enabled = true

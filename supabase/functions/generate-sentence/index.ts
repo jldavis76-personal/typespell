@@ -49,9 +49,9 @@ serve(async (req) => {
       ],
     }
 
-    // Invoke the model
+    // Invoke the model using cross-region inference profile
     const command = new InvokeModelCommand({
-      modelId: 'anthropic.claude-3-haiku-20240307-v1:0',
+      modelId: 'us.anthropic.claude-3-5-haiku-20241022-v1:0',
       contentType: 'application/json',
       accept: 'application/json',
       body: JSON.stringify(payload),
